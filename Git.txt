@@ -1,0 +1,130 @@
+Git - It help to tract or control the version of code by reverting.
+
+1. configure the Name and Email
+
+  git config --global user.name "Sooraj"
+  git config --global user.email sooraj.np12@gmail.com
+ 
+2. setting the initial branch as main
+ 
+  git config → Used to set Git configuration options
+
+  --global → Applies the setting to all repositories for your user  account
+
+   init.defaultBranch → The setting that controls the default branch name when you run git init
+
+   main → Sets the default branch name to main
+   
+3.initialize git repo
+	
+   git init
+   
+4. Get status of git repo
+
+	 git status
+	 
+5. Tracking file ( it help to revert or manage the different versions.)
+  
+  	git add <filename>
+  		or
+  	git add index.html ,  
+  	
+  	//track all the files  
+  		git add --all
+  	
+  	
+git config --global init.defaultBranch main
+
+
+6.To remove the tracking
+	git rm --cached <file>
+	
+7. .gitignore - This allpws us to ignore certain files,folders,or even just entrie extenrsions
+		(some confidential/secret stuff)
+		
+	inside this file we specifes the files that should ignore by #
+
+	in git status no longer will show the ignored files 
+	eg: git branch main
+		.gitignore
+	        KCC Logo.png
+	        index.htm 
+         	secret recipe.htm
+
+8. Git Difference
+	help to understand the difference that the files are changed.
+	before and after modification
+	
+	git diff
+	
+	
+###  working files , staging, repo
+
+	Area			Meaning
+	Working Directory	Your actual project files
+	Staging Area (Index)	Files ready to be committed
+	Repository		Saved commits (history)
+	
+	1️⃣ What is Staging?
+	📌 Staging = selecting files for the next commit
+	
+		git add file.txt
+	
+7. git restore 	
+	
+	git restore <filename> // which help to restore file from last commit
+	
+
+8. Removing from staging 
+	git restore --staged index.html
+	
+9. braches are the copy of the main 
+	it enables to merge with the main
+
+	creating branch
+		git branch <branch_name>
+	
+	show all the branches 
+		git branch
+	
+	switch branch
+		git switch branch
+		
+ Then do commit after the change
+ 
+10. Merging the branches into the main
+
+	git merge -m "<message for the merge>" <branch_name>
+	
+   Deleteing branch after merge
+   	
+   	git branch -d <branchname>
+   	
+⚠️ What is a Git merge conflict?
+
+A Git merge conflict happens when Git cannot automatically combine changes from two branches.
+
+👉 This usually occurs when the same part of the same file was changed differently in both branches.
+	
+	
+	
+	GITHUB
+	
+ adding existing folder or files to the github using remote
+ 
+ git remote add origin https://github.com/SoorajTechie/DateWithGit.git
+       It connects your local Git repository to a remote GitHub repository and names that 			 			 connection origin.
+       
+ git branch -M master 
+ 	it rename the current branch to master
+ git push -u origin main  
+	it will push the entire files into the github
+ 	it pushes the main brach files (core one)
+ 	
+ git push -all
+ 	it pushes all the branches into the github repo
+	
+	
+	
+	
+	
